@@ -1,3 +1,5 @@
+
+
 # second_music
 一个聚合音乐客户端。
 
@@ -45,5 +47,4 @@
 * [bilibili-api](https://github.com/MoyuScript/bilibili-api)：哔哩哔哩的API调用模块
 
 ## 开源协议
-MIT
-
+[MIT](LICENSE.md)
